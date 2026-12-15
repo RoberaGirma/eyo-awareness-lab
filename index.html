@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EYO Cybersecurity Awareness Lab</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 30px 15px;
+  color: #222;
+}
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #ccc;
+}
+h1 { color: #1877f2; }
+.warning {
+  background: #fff3cd;
+  padding: 15px;
+  border-radius: 6px;
+}
+button {
+  background: #1877f2;
+  color: white;
+  border: 0;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#lesson { margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>EYO Cybersecurity Awareness Lab</h1>
+
+<div class="warning">
+<strong>TRAINING SIMULATION</strong><br>
+This website teaches you how to recognize phishing.
+Never enter real passwords into untrusted websites.
+</div>
+
+<h2>Recognize phishing attacks</h2>
+<p>Phishing is an attempt to trick people into revealing
+sensitive information through deceptive messages or websites.</p>
+
+<h3>Warning signs</h3>
+<ul>
+<li>Unexpected login requests.</li>
+<li>Suspicious or misspelled website addresses.</li>
+<li>Messages creating urgency or fear.</li>
+<li>Unexpected attachments or links.</li>
+<li>Requests for passwords or verification codes.</li>
+</ul>
+
+<button onclick="showLesson()">Start awareness lesson</button>
+
+<div id="lesson"></div>
+</div>
+
+<script>
+function showLesson() {
+  document.getElementById("lesson").textContent =
+    "Good security practice: verify the website address, " +
+    "never share your password, and report suspicious messages.";
+}
+</script>
+</body>
+</html>
